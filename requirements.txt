@@ -1,0 +1,7 @@
+streamlit
+PyPDF2
+pandas
+plotly
+pdf2image
+pytesseract
+openpyxl
